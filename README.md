@@ -1,8 +1,10 @@
 # Kirsaani Website
 
-Website for Kirsaani Catering — fresh homemade tiffin, catering and party hall bookings in Kharar and nearby Mohali.
+Website for Kirsaani — 100% pure vegetarian fresh homemade tiffin and pure-veg catering for parties in Kharar and nearby Mohali. Kirsaani supplies pure-veg food for parties at Nawab Party Hall, Kharar.
+
+📍 Sec. 123, Sunny Enclave, Kharar • 📞 M. 77195-84746
 
 Order / enquire on Instagram: [@kirsaanicatering](https://www.instagram.com/kirsaanicatering/)
 DM "MENU", "TIFFIN" or "PARTY".
 
-Prices, timings and order number will be added after family confirmation.
+Prices and timings will be added after family confirmation.
