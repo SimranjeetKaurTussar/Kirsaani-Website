@@ -62,7 +62,8 @@ p{margin:0}
 .nav-links a:hover{opacity:1;text-decoration:underline;text-underline-offset:6px}
 .nav-actions{display:flex;align-items:center;gap:10px}
 .clock{display:inline-flex;align-items:center;gap:8px;font-weight:800;font-size:.95rem;font-variant-numeric:tabular-nums;
-  border:1.5px solid var(--j-line);border-radius:999px;padding:8px 16px;white-space:nowrap}
+  border:1.5px solid var(--j-line);border-radius:999px;padding:8px 16px;white-space:nowrap;
+  background:rgba(127,127,127,.16);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
 .clock i{width:9px;height:9px;border-radius:50%;background:var(--gold);flex:none;box-shadow:0 0 0 3px rgba(217,164,91,.3)}
 .nav .btn-accent{min-height:47px;padding:10px 22px}
 
@@ -367,9 +368,13 @@ html.js-reveal .reveal.d3{transition-delay:.24s}
   .show-giant{left:67%}
 }
 @media(max-width:640px){
-  .brand{font-size:1.15rem}
-  .clock{font-size:.8rem;padding:6px 11px;gap:6px}
-  .nav .btn-accent,.nav .btn-wa{padding:9px 13px;font-size:.84rem;white-space:nowrap;min-height:44px}
+  .brand{font-size:1.05rem}
+  .clock{font-size:.76rem;padding:6px 10px;gap:6px}
+  .clock i{width:7px;height:7px}
+  .nav .btn-accent,.nav .btn-wa{padding:9px 12px;font-size:.84rem;white-space:nowrap;min-height:44px}
+  .btn{padding:12px 20px;min-height:52px}
+  #party-hall .hero-cta{gap:10px}
+  #party-hall .hero-cta .btn{flex:1 1 0;padding-inline:10px;font-size:.98rem;white-space:nowrap}
   .nav-wa-full{display:none}
   .nav-wa-short{display:inline}
   .nav-in{gap:8px}
@@ -423,7 +428,7 @@ html.js-reveal .reveal.d3{transition-delay:.24s}
       <a href="#book">Book</a>
     </nav>
     <div class="nav-actions">
-      <span class="clock" aria-label="Time of day as you scroll"><i></i><span id="clockReadout">9:00 AM</span></span>
+      <span class="clock" aria-label="Current time in India, IST"><i></i><span id="clockReadout">IST</span></span>
       <a class="btn btn-wa" href="https://wa.me/917508799005?text=Hi%20Kirsaani!%20I%20want%20to%20order.%20Please%20share%20the%20menu%20and%20details." target="_blank" rel="noopener" data-wa-order="1" aria-label="Order on WhatsApp"><span class="nav-wa-full" aria-hidden="true">Order on WhatsApp</span><span class="nav-wa-short" aria-hidden="true">WhatsApp</span></a>
     </div>
   </div>
@@ -509,7 +514,7 @@ html.js-reveal .reveal.d3{transition-delay:.24s}
       <div class="menu-layout reveal">
         <div>
           <div class="menu-list" id="menuList"></div>
-          <p class="menu-note">Want the full menu with prices? Send <b>“MENU”</b> on WhatsApp.</p>
+          <p class="menu-note">Want the full menu with prices? Message us on WhatsApp.</p>
         </div>
         <div class="menu-side">
           <div class="menu-preview">
@@ -556,7 +561,7 @@ html.js-reveal .reveal.d3{transition-delay:.24s}
       <p>Party at Nawab Party Hall? Kirsaani supplies the pure-veg food. For hall booking and non-veg at the hall, Nawab Party Hall will guide you.</p>
       <div class="hero-cta">
         <a class="btn btn-gold" href="#book">Book your date</a>
-        <a class="btn btn-wa" href="https://wa.me/917508799005?text=PARTY" target="_blank" rel="noopener">WhatsApp “PARTY”</a>
+        <a class="btn btn-wa" href="https://wa.me/917508799005?text=PARTY" target="_blank" rel="noopener">WhatsApp Us</a>
       </div>
     </div>
   </section>
@@ -693,12 +698,12 @@ html.js-reveal .reveal.d3{transition-delay:.24s}
         <article class="step">
           <div class="num">2</div>
           <div>
-            <h3>Send one word</h3>
-            <p>Tap a word — WhatsApp opens with it ready, just tap send.</p>
+            <h3>Message us</h3>
+            <p>Tap what you need — WhatsApp opens ready, just tap send.</p>
             <div class="keyword-row">
-              <a class="keyword" href="https://wa.me/917508799005?text=MENU" target="_blank" rel="noopener">MENU</a>
-              <a class="keyword" href="https://wa.me/917508799005?text=TIFFIN" target="_blank" rel="noopener">TIFFIN</a>
-              <a class="keyword" href="https://wa.me/917508799005?text=PARTY" target="_blank" rel="noopener">PARTY</a>
+              <a class="keyword" href="https://wa.me/917508799005?text=MENU" target="_blank" rel="noopener">See Menu</a>
+              <a class="keyword" href="https://wa.me/917508799005?text=TIFFIN" target="_blank" rel="noopener">Tiffin</a>
+              <a class="keyword" href="https://wa.me/917508799005?text=PARTY" target="_blank" rel="noopener">Party</a>
             </div>
           </div>
         </article>
@@ -714,7 +719,7 @@ html.js-reveal .reveal.d3{transition-delay:.24s}
           <h2>Hungry? Planning <em>a party?</em></h2>
           <p>Send us a WhatsApp message. Fresh homemade food is one message away.</p>
           <div class="cta-row">
-            <a class="btn btn-wa" href="https://wa.me/917508799005?text=MENU" target="_blank" rel="noopener">WhatsApp “MENU”</a>
+            <a class="btn btn-wa" href="https://wa.me/917508799005?text=MENU" target="_blank" rel="noopener">WhatsApp Us</a>
             <a class="btn btn-line" href="tel:+917719584746">Call 77195-84746</a>
           </div>
         </div>
@@ -733,7 +738,7 @@ html.js-reveal .reveal.d3{transition-delay:.24s}
     </div>
     <div>
       <a class="handle" href="https://www.instagram.com/kirsaanicatering/" target="_blank" rel="noopener">Instagram — @kirsaanicatering</a>
-      <p>WhatsApp “MENU” · “TIFFIN” · “PARTY”</p>
+      <p>Message us on WhatsApp for menu &amp; prices</p>
       <p>Tiffin · Pure-Veg Catering · Nawab Party Hall</p>
     </div>
   </div>
@@ -1138,7 +1143,7 @@ document.getElementById('bookWa').addEventListener('click', function(e){
   if (!bookingReady()) e.preventDefault();
 });
 
-/* ---------- Scroll journey: clock + day-to-night + pinned dishes ---------- */
+/* ---------- Scroll journey: day-to-night colours + pinned dishes ---------- */
 var journey = document.getElementById('journey');
 var heroEl = document.getElementById('hero');
 var heroGiant = document.getElementById('heroGiant');
@@ -1164,13 +1169,25 @@ function journeyColors(p){
     line: mixA('#1e1b18', '#f4ede2', inkT, 0.30)
   };
 }
-function clockText(p){
-  var mins = Math.round(9 * 60 + p * 12 * 60); /* 9:00 AM -> 9:00 PM */
-  var h24 = Math.floor(mins / 60), m = mins % 60;
-  var ap = h24 >= 12 ? 'PM' : 'AM';
-  var h = h24 % 12 || 12;
-  return h + ':' + (m < 10 ? '0' : '') + m + ' ' + ap;
+/* Header clock: real current IST time (Asia/Kolkata), updated live */
+function updateIstClock(){
+  var text;
+  try {
+    text = new Intl.DateTimeFormat('en-IN', {
+      timeZone:'Asia/Kolkata', hour:'numeric', minute:'2-digit', hour12:true
+    }).format(new Date()).toUpperCase();
+  } catch(e) {
+    var ist = new Date(Date.now() + (330 + new Date().getTimezoneOffset()) * 60000);
+    var h24 = ist.getHours(), m = ist.getMinutes();
+    text = (h24 % 12 || 12) + ':' + (m < 10 ? '0' : '') + m + ' ' + (h24 >= 12 ? 'PM' : 'AM');
+  }
+  clockEl.textContent = text + ' IST';
 }
+updateIstClock();
+setInterval(updateIstClock, 15000);
+document.addEventListener('visibilitychange', function(){
+  if (!document.hidden) updateIstClock();
+});
 
 var smoothJourney = 0, smoothShow = 0, smoothHero = 0;
 function frame(){
@@ -1195,14 +1212,13 @@ function frame(){
     if (Math.abs(sTarget - smoothShow) < 0.0004) smoothShow = sTarget;
   }
 
-  /* Day -> night colours + clock */
+  /* Day -> night colours (scroll journey) */
   var c = journeyColors(smoothJourney);
   journey.style.backgroundColor = c.bg;
   var root = document.documentElement.style;
   root.setProperty('--j-ink', c.ink);
   root.setProperty('--j-muted', c.muted);
   root.setProperty('--j-line', c.line);
-  clockEl.textContent = clockText(smoothJourney);
 
   /* Hero: board drifts/tilts/scales, giant word parallax + crop */
   if (!reduced) {
